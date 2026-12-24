@@ -84,7 +84,7 @@ main {
     margin: 0 auto;
     padding: 0 1rem;
 }
-.welcomessection {
+.welcomesection {
     text-align: center;
     padding: 3rem 1.5rem;
 }
@@ -285,5 +285,149 @@ hr {
     .aboutwhy,
     .aboutvalues {
         padding: 4rem 2rem;
+    }
+}
+.servicesintro {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+.servicesintro h2 {
+    font-size: 2.2rem;
+    color: var(--brown);
+    margin-bottom: 15px;
+}
+.servicesintro p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--dark-brown);
+}
+.serviceslist {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+.serviceslist h2 {
+    text-align: center;
+    color: var(--brown);
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+.servicesgrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+.servicecard {
+    background-color: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(48, 39, 31, 0.12);
+}
+.servicecard img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    display: block;
+    background-color: var(--cream);
+}
+.serviceinfo {
+    padding: 20px;
+}
+.serviceinfo h3 {
+    color: var(--brown);
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+.serviceinfo p {
+    color: var(--dark-brown);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+.servicescomparison {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 25px 20px;
+    text-align: center;
+}
+.servicescomparison h2 {
+    color: var(--brown);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+.servicescomparison p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+.tablecontainer {
+    overflow-x: auto;
+}
+.servicescomparison table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--white);
+}
+.servicescomparison th,
+.servicescomparison td {
+    padding: 15px;
+    border: 1px solid var(--light-beige);
+    text-align: left;
+}
+.servicescomparison th {
+    background-color: var(--brown);
+    color: var(--white);
+}
+.servicescomparison tr:nth-child(even) {
+    background-color: var(--cream);
+}
+.whychoose {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 35px 25px;
+    text-align: center;
+    background-color: var(--light-beige);
+    border-radius: 12px;
+}
+.whychoose h2 {
+    color: var(--brown);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+.whychoose p {
+    color: var(--dark-brown);
+    line-height: 1.8;
+}
+.servicesbooking {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+.servicesbooking h2 {
+    color: var(--brown);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+.servicesbooking p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+.servicesbooking a {
+    display: inline-block;
+    background-color: var(--brown);
+    color: var(--white);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+.servicesbooking a:hover,
+.servicesbooking a:focus {
+    background-color: var(--dark-brown);
+}
+@media (min-width: 768px) {
+    .servicesgrid {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
