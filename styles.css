@@ -1,4 +1,3 @@
-
 :root {
     --cream: #F5EAE1;
     --light-beige: #E8D8CA;
@@ -22,12 +21,10 @@ h1, h2,h3 {
     color: var(--dark-brown);
     font-weight: 500;
 }
-
 h1 {
     font-size: 2.5rem;
     letter-spacing: 0.08rem;
 }
-
 h2 {
     font-size: 2.5rem;
     line-height: 1.2;
@@ -36,25 +33,22 @@ header {
     position: sticky;
     top: 0;
     z-index: 10;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-
     padding: 0.8rem 5%;
     background-color: var(--brown);
+     text-align: center;
+    gap: 1rem;
 }
-
 header h1,
 header p {
     color: var(--white);
 }
-
 header h1 {
     margin: 0;
 }
-
 header p {
     margin: 0;
     font-size: 0.8rem;
@@ -67,24 +61,19 @@ nav {
     flex-wrap: wrap;
     gap: 1.5rem;
 }
-
 nav a {
     color: var(--white);
     text-decoration: none;
-
     font-family: "Cormorant Garamond", Georgia, serif;
     font-size: 1.1rem;
     font-weight: bold;
     letter-spacing: 0.05rem;
-
     transition: color 0.3s ease;
 }
-
 nav a:hover {
     color: var(--light-beige);
     text-decoration: none;
 }
-
 nav a:focus {
     outline: 2px solid var(--white);
     outline-offset: 4px;
@@ -95,68 +84,61 @@ main {
     margin: 0 auto;
     padding: 0 1rem;
 }
-.welcome-section {
+.welcomessection {
     text-align: center;
     padding: 3rem 1.5rem;
 }
 
-.welcome-section h2 {
+.welcomesection h2 {
     font-size: 3.5rem;
     font-weight: 700;
     letter-spacing: 0.05rem;
     margin-bottom: 1rem;
 }
-
-.welcome-section p {
+.welcomesection p {
     max-width: 38rem;
     margin: 0 auto 2rem;
 }
-
-.welcome-section img {
+.welcomesection img {
     display: block;
-    width: 65%;
+    width: 100%;
     max-width: 500px;
     height: auto;
     margin: 0 auto;
-
     border-radius: 0.5rem;
     box-shadow: 0 5px 15px rgba(48, 39, 31, 0.2);
 }
-.appointment-section {
+.appointmentsection {
     padding: 4rem 1.5rem;
     background-color: var(--light-beige);
     text-align: center;
 }
-.appointment-section h2 {
+.appointmentsection h2 {
     margin-top: 0;
 }
-.appointment-section p {
+.appointmentsection p {
     max-width: 38rem;
     margin: 0 auto 2rem;
 }
-.appointment-section a {
+.appointmentsection a {
     display: inline-block;
     padding: 0.9rem 2.5rem;
-
     background-color: var(--dark-brown);
     color: var(--white);
-
     font-family: "Cormorant Garamond", Georgia, serif;
     font-size: 1.2rem;
     font-weight: bold;
     letter-spacing: 0.05rem;
-
     text-decoration: none;
     border: none;
     cursor: pointer;
-
     transition: background-color 0.3s ease;
 }
-.appointment-section a:hover {
+.appointmentsection a:hover {
     background-color: var(--brown);
     text-decoration: none;
 }
-.appointment-section a:focus {
+.appointmentsection a:focus {
     outline: 2px solid var(--dark-brown);
     outline-offset: 4px;
     text-decoration: none;
@@ -168,7 +150,6 @@ footer {
     text-align: center;
     font-weight: bold;
 }
-
 footer p {
     margin: 0;
 }
@@ -176,35 +157,133 @@ hr {
     border: none;
     border-top: 1px solid var(--light-beige);
 }
-@media (max-width: 768px) {
+@media (min-width: 768px) {
     header {
-        flex-direction: column;
-        gap: 0.5rem;
-        text-align: center;
-        padding: 1rem;
+        flex-direction: row;
+        gap: 0;
+        text-align: left;
+        padding: 0.8rem 5%;
     }
     header h1 {
-        font-size: 2rem;
-    }
-    nav {
-        gap: 1rem;
-    }
-    nav a {
-        font-size: 1rem;
-    }
-    .welcome-section {
-        padding: 2rem 0.5rem;
-    }
-    .welcome-section h2 {
         font-size: 2.5rem;
     }
-    .welcome-section img {
-        width: 100%;
+    nav {
+        gap: 1.5rem;
     }
-    .appointment-section {
-        padding: 3rem 1rem;
+    nav a {
+        font-size: 1.1rem;
     }
-    .appointment-section h2 {
-        font-size: 2.2rem;
+    .welcomesection {
+        padding: 3rem 1.5rem;
+    }
+    .welcomesection h2 {
+        font-size: 3.5rem;
+    }
+    .welcomesection img {
+        width: 65%;
+    }
+    .appointmentsection {
+        padding: 4rem 1.5rem;
+    }
+    .appointmentsection h2 {
+        font-size: 2.5rem;
+    }
+}
+.aboutstory,
+.aboutmission,
+.aboutvision,
+.aboutwhy,
+.aboutvalues {
+    padding: 3rem 1.5rem;
+}
+.aboutstory {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 1.5rem;
+}
+.storytext {
+    max-width: 35rem;
+}
+.storytext h2,
+.aboutmission h2,
+.aboutvision h2,
+.aboutwhy h2,
+.aboutvalues h2 {
+    font-size: 2.5rem;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+.storytext p,
+.aboutmission p,
+.aboutvision p,
+.aboutwhy p {
+    line-height: 1.8;
+}
+.storyimage {
+    width: 100%;
+    max-width: 400px;
+}
+.storyimage img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    box-shadow: 0 5px 15px rgba(48, 39, 31, 0.2);
+}
+.aboutmission,
+.aboutvision {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+.aboutwhy {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+.aboutwhy ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+    padding-left: 1.5rem;
+}
+.aboutvalues {
+    max-width: 850px;
+    margin: 0 auto;
+}
+.aboutvalues h2 {
+    text-align: center;
+}
+.aboutvalues ol {
+    line-height: 2;
+    padding-left: 2rem;
+}
+
+.aboutvalues li {
+    margin-bottom: 0.5rem;
+}
+@media (min-width: 768px) {
+    .aboutstory {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 3rem;
+        padding: 4rem 2rem;
+    }
+    .storytext {
+        flex: 1;
+    }
+
+    .storyimage {
+        flex: 1;
+        max-width: 450px;
+    }
+    .aboutmission,
+    .aboutvision,
+    .aboutwhy,
+    .aboutvalues {
+        padding: 4rem 2rem;
     }
 }
